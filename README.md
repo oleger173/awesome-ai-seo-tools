@@ -70,6 +70,7 @@ Entries appear once, alphabetically within their main workflow. [How we select t
 
 ## AI Search Visibility
 
+- [Citability](https://citability.dev/scan) - Runs 18 checks on a live page for AI crawler access, structured data and answer-first content.
 - [Knowatoa](https://knowatoa.com/) - Runs buyer questions across AI platforms and shows which companies appear for each client.
 - [OtterlyAI](https://otterly.ai/) - Tracks brand mentions and website citations in ChatGPT, Google AI Overviews and Gemini.
 - [Peec AI](https://peec.ai/) - Identifies sources that influence AI answers about a brand and prioritizes follow-up tasks.
